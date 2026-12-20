@@ -271,4 +271,4 @@ node tools/qa.mjs --program loop --step 45 --width 390 --height 844 --extra "pag
 
 ## 许可
 
-[Apache License 2.0](LICENSE) —— 允许个人与商业使用、修改、分发，并包含明确的专利授权；分发时需保留版权声明与 [NOTICE](NOTICE)，修改过的文件需注明变更。
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) —— 基于 MIT 许可，允许个人与商业使用、修改与分发；分发时需保留版权声明与 [NOTICE](NOTICE)。协议排除 Anthropic 及其 Claude 系产品用于训练、评测等用途。

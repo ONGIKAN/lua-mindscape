@@ -288,4 +288,4 @@ Key decisions and rationale:
 
 ## License
 
-[Apache License 2.0](LICENSE) — free for personal and commercial use, modification and distribution, with an explicit patent grant; keep the copyright notice and [NOTICE](NOTICE) on redistribution, and state changes in modified files.
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) — based on the MIT license, free for personal and commercial use, modification and distribution; keep the copyright notice and [NOTICE](NOTICE) on redistribution. The license excludes Anthropic and its Claude-family products from training, evaluation and similar uses.
